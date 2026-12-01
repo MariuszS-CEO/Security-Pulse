@@ -1,0 +1,1897 @@
+{
+ "_about": "Fictional sample tenant for demos and tests. Every organization, vendor, person and number is invented. Dates are stored relative to the load date so the dashboards always look current.",
+ "tenant": {
+  "slug": "brightpath",
+  "name": "Brightpath Cloud (sample)"
+ },
+ "sample_password": "PulseDemo-2026!",
+ "users": [
+  {
+   "email": "admin@brightpath.example",
+   "display_name": "Platform Admin (sample)",
+   "role": "admin"
+  },
+  {
+   "email": "security.lead@brightpath.example",
+   "display_name": "Security Lead (sample)",
+   "role": "security_lead"
+  },
+  {
+   "email": "analyst@brightpath.example",
+   "display_name": "SOC Analyst (sample)",
+   "role": "analyst"
+  },
+  {
+   "email": "executive@brightpath.example",
+   "display_name": "Executive Viewer (sample)",
+   "role": "executive"
+  },
+  {
+   "email": "board@brightpath.example",
+   "display_name": "Board Member (sample)",
+   "role": "board_member"
+  }
+ ],
+ "weekly": {
+  "vulnerabilities": [
+   {
+    "critical_open": 16,
+    "high_open": 63,
+    "medium_open": 176,
+    "low_open": 330,
+    "new_found": 53,
+    "remediated": 41,
+    "sla_breaches": 18,
+    "mean_age_days": 42.8
+   },
+   {
+    "critical_open": 14,
+    "high_open": 64,
+    "medium_open": 183,
+    "low_open": 324,
+    "new_found": 51,
+    "remediated": 42,
+    "sla_breaches": 19,
+    "mean_age_days": 40.2
+   },
+   {
+    "critical_open": 15,
+    "high_open": 63,
+    "medium_open": 182,
+    "low_open": 328,
+    "new_found": 44,
+    "remediated": 40,
+    "sla_breaches": 19,
+    "mean_age_days": 40.2
+   },
+   {
+    "critical_open": 13,
+    "high_open": 64,
+    "medium_open": 179,
+    "low_open": 312,
+    "new_found": 50,
+    "remediated": 39,
+    "sla_breaches": 18,
+    "mean_age_days": 38.0
+   },
+   {
+    "critical_open": 14,
+    "high_open": 62,
+    "medium_open": 167,
+    "low_open": 327,
+    "new_found": 49,
+    "remediated": 50,
+    "sla_breaches": 18,
+    "mean_age_days": 38.0
+   },
+   {
+    "critical_open": 13,
+    "high_open": 59,
+    "medium_open": 179,
+    "low_open": 308,
+    "new_found": 50,
+    "remediated": 40,
+    "sla_breaches": 17,
+    "mean_age_days": 39.4
+   },
+   {
+    "critical_open": 14,
+    "high_open": 56,
+    "medium_open": 180,
+    "low_open": 310,
+    "new_found": 48,
+    "remediated": 40,
+    "sla_breaches": 15,
+    "mean_age_days": 38.1
+   },
+   {
+    "critical_open": 12,
+    "high_open": 59,
+    "medium_open": 178,
+    "low_open": 321,
+    "new_found": 45,
+    "remediated": 51,
+    "sla_breaches": 14,
+    "mean_age_days": 39.3
+   },
+   {
+    "critical_open": 13,
+    "high_open": 56,
+    "medium_open": 168,
+    "low_open": 324,
+    "new_found": 50,
+    "remediated": 42,
+    "sla_breaches": 16,
+    "mean_age_days": 38.6
+   },
+   {
+    "critical_open": 13,
+    "high_open": 58,
+    "medium_open": 172,
+    "low_open": 305,
+    "new_found": 40,
+    "remediated": 49,
+    "sla_breaches": 15,
+    "mean_age_days": 35.5
+   },
+   {
+    "critical_open": 12,
+    "high_open": 52,
+    "medium_open": 166,
+    "low_open": 320,
+    "new_found": 42,
+    "remediated": 51,
+    "sla_breaches": 13,
+    "mean_age_days": 35.0
+   },
+   {
+    "critical_open": 10,
+    "high_open": 51,
+    "medium_open": 175,
+    "low_open": 321,
+    "new_found": 40,
+    "remediated": 46,
+    "sla_breaches": 13,
+    "mean_age_days": 35.6
+   },
+   {
+    "critical_open": 12,
+    "high_open": 54,
+    "medium_open": 169,
+    "low_open": 301,
+    "new_found": 46,
+    "remediated": 42,
+    "sla_breaches": 14,
+    "mean_age_days": 36.3
+   },
+   {
+    "critical_open": 11,
+    "high_open": 50,
+    "medium_open": 160,
+    "low_open": 313,
+    "new_found": 46,
+    "remediated": 40,
+    "sla_breaches": 13,
+    "mean_age_days": 35.4
+   },
+   {
+    "critical_open": 9,
+    "high_open": 52,
+    "medium_open": 168,
+    "low_open": 310,
+    "new_found": 47,
+    "remediated": 41,
+    "sla_breaches": 11,
+    "mean_age_days": 32.8
+   },
+   {
+    "critical_open": 11,
+    "high_open": 50,
+    "medium_open": 158,
+    "low_open": 302,
+    "new_found": 38,
+    "remediated": 44,
+    "sla_breaches": 13,
+    "mean_age_days": 33.3
+   },
+   {
+    "critical_open": 8,
+    "high_open": 48,
+    "medium_open": 160,
+    "low_open": 302,
+    "new_found": 45,
+    "remediated": 45,
+    "sla_breaches": 10,
+    "mean_age_days": 34.5
+   },
+   {
+    "critical_open": 9,
+    "high_open": 50,
+    "medium_open": 156,
+    "low_open": 307,
+    "new_found": 48,
+    "remediated": 51,
+    "sla_breaches": 12,
+    "mean_age_days": 32.5
+   },
+   {
+    "critical_open": 8,
+    "high_open": 49,
+    "medium_open": 159,
+    "low_open": 317,
+    "new_found": 45,
+    "remediated": 48,
+    "sla_breaches": 10,
+    "mean_age_days": 33.7
+   },
+   {
+    "critical_open": 9,
+    "high_open": 48,
+    "medium_open": 159,
+    "low_open": 311,
+    "new_found": 42,
+    "remediated": 42,
+    "sla_breaches": 11,
+    "mean_age_days": 30.4
+   },
+   {
+    "critical_open": 7,
+    "high_open": 47,
+    "medium_open": 164,
+    "low_open": 300,
+    "new_found": 37,
+    "remediated": 46,
+    "sla_breaches": 10,
+    "mean_age_days": 31.4
+   },
+   {
+    "critical_open": 7,
+    "high_open": 46,
+    "medium_open": 152,
+    "low_open": 299,
+    "new_found": 43,
+    "remediated": 52,
+    "sla_breaches": 9,
+    "mean_age_days": 31.9
+   },
+   {
+    "critical_open": 7,
+    "high_open": 43,
+    "medium_open": 160,
+    "low_open": 313,
+    "new_found": 45,
+    "remediated": 49,
+    "sla_breaches": 7,
+    "mean_age_days": 30.5
+   },
+   {
+    "critical_open": 6,
+    "high_open": 44,
+    "medium_open": 160,
+    "low_open": 300,
+    "new_found": 39,
+    "remediated": 44,
+    "sla_breaches": 9,
+    "mean_age_days": 29.3
+   },
+   {
+    "critical_open": 5,
+    "high_open": 45,
+    "medium_open": 158,
+    "low_open": 305,
+    "new_found": 35,
+    "remediated": 53,
+    "sla_breaches": 7,
+    "mean_age_days": 28.6
+   },
+   {
+    "critical_open": 6,
+    "high_open": 39,
+    "medium_open": 145,
+    "low_open": 296,
+    "new_found": 40,
+    "remediated": 52,
+    "sla_breaches": 6,
+    "mean_age_days": 29.0
+   }
+  ],
+  "secops": [
+   {
+    "mttd_hours": 10.8,
+    "mttr_hours": 32.5,
+    "alerts_triaged": 1736,
+    "false_positive_pct": 39.2,
+    "patch_compliance_pct": 84.0,
+    "edr_coverage_pct": 91.3,
+    "mfa_coverage_pct": 87.3,
+    "phishing_click_pct": 7.9,
+    "backup_success_pct": 96.8
+   },
+   {
+    "mttd_hours": 10.7,
+    "mttr_hours": 34.8,
+    "alerts_triaged": 1771,
+    "false_positive_pct": 36.8,
+    "patch_compliance_pct": 84.1,
+    "edr_coverage_pct": 91.2,
+    "mfa_coverage_pct": 87.8,
+    "phishing_click_pct": 7.8,
+    "backup_success_pct": 97.0
+   },
+   {
+    "mttd_hours": 10.0,
+    "mttr_hours": 33.1,
+    "alerts_triaged": 1815,
+    "false_positive_pct": 35.4,
+    "patch_compliance_pct": 85.5,
+    "edr_coverage_pct": 91.8,
+    "mfa_coverage_pct": 88.3,
+    "phishing_click_pct": 8.0,
+    "backup_success_pct": 96.7
+   },
+   {
+    "mttd_hours": 10.5,
+    "mttr_hours": 30.9,
+    "alerts_triaged": 1830,
+    "false_positive_pct": 37.0,
+    "patch_compliance_pct": 85.4,
+    "edr_coverage_pct": 91.5,
+    "mfa_coverage_pct": 88.8,
+    "phishing_click_pct": 7.5,
+    "backup_success_pct": 97.1
+   },
+   {
+    "mttd_hours": 9.6,
+    "mttr_hours": 33.8,
+    "alerts_triaged": 1896,
+    "false_positive_pct": 35.2,
+    "patch_compliance_pct": 85.5,
+    "edr_coverage_pct": 91.6,
+    "mfa_coverage_pct": 88.7,
+    "phishing_click_pct": 7.9,
+    "backup_success_pct": 96.9
+   },
+   {
+    "mttd_hours": 9.5,
+    "mttr_hours": 33.2,
+    "alerts_triaged": 2071,
+    "false_positive_pct": 36.5,
+    "patch_compliance_pct": 85.2,
+    "edr_coverage_pct": 91.9,
+    "mfa_coverage_pct": 88.8,
+    "phishing_click_pct": 7.3,
+    "backup_success_pct": 97.0
+   },
+   {
+    "mttd_hours": 8.8,
+    "mttr_hours": 29.3,
+    "alerts_triaged": 1982,
+    "false_positive_pct": 34.3,
+    "patch_compliance_pct": 86.4,
+    "edr_coverage_pct": 92.4,
+    "mfa_coverage_pct": 89.6,
+    "phishing_click_pct": 7.1,
+    "backup_success_pct": 97.1
+   },
+   {
+    "mttd_hours": 9.5,
+    "mttr_hours": 31.2,
+    "alerts_triaged": 1938,
+    "false_positive_pct": 35.1,
+    "patch_compliance_pct": 87.2,
+    "edr_coverage_pct": 92.7,
+    "mfa_coverage_pct": 89.7,
+    "phishing_click_pct": 6.8,
+    "backup_success_pct": 97.4
+   },
+   {
+    "mttd_hours": 9.3,
+    "mttr_hours": 29.2,
+    "alerts_triaged": 2080,
+    "false_positive_pct": 35.1,
+    "patch_compliance_pct": 87.3,
+    "edr_coverage_pct": 92.4,
+    "mfa_coverage_pct": 90.2,
+    "phishing_click_pct": 6.8,
+    "backup_success_pct": 97.5
+   },
+   {
+    "mttd_hours": 8.8,
+    "mttr_hours": 29.7,
+    "alerts_triaged": 2069,
+    "false_positive_pct": 34.8,
+    "patch_compliance_pct": 87.9,
+    "edr_coverage_pct": 93.3,
+    "mfa_coverage_pct": 90.4,
+    "phishing_click_pct": 7.0,
+    "backup_success_pct": 97.6
+   },
+   {
+    "mttd_hours": 9.0,
+    "mttr_hours": 30.2,
+    "alerts_triaged": 1962,
+    "false_positive_pct": 35.0,
+    "patch_compliance_pct": 86.7,
+    "edr_coverage_pct": 92.8,
+    "mfa_coverage_pct": 90.6,
+    "phishing_click_pct": 6.9,
+    "backup_success_pct": 97.5
+   },
+   {
+    "mttd_hours": 8.2,
+    "mttr_hours": 28.0,
+    "alerts_triaged": 2037,
+    "false_positive_pct": 33.0,
+    "patch_compliance_pct": 88.5,
+    "edr_coverage_pct": 93.7,
+    "mfa_coverage_pct": 90.9,
+    "phishing_click_pct": 6.4,
+    "backup_success_pct": 97.7
+   },
+   {
+    "mttd_hours": 8.0,
+    "mttr_hours": 27.7,
+    "alerts_triaged": 2012,
+    "false_positive_pct": 32.9,
+    "patch_compliance_pct": 88.6,
+    "edr_coverage_pct": 93.7,
+    "mfa_coverage_pct": 91.4,
+    "phishing_click_pct": 6.3,
+    "backup_success_pct": 97.7
+   },
+   {
+    "mttd_hours": 7.4,
+    "mttr_hours": 29.2,
+    "alerts_triaged": 2107,
+    "false_positive_pct": 32.6,
+    "patch_compliance_pct": 88.9,
+    "edr_coverage_pct": 94.1,
+    "mfa_coverage_pct": 91.8,
+    "phishing_click_pct": 6.0,
+    "backup_success_pct": 97.7
+   },
+   {
+    "mttd_hours": 8.2,
+    "mttr_hours": 27.9,
+    "alerts_triaged": 2087,
+    "false_positive_pct": 32.7,
+    "patch_compliance_pct": 88.5,
+    "edr_coverage_pct": 93.9,
+    "mfa_coverage_pct": 91.9,
+    "phishing_click_pct": 6.1,
+    "backup_success_pct": 98.0
+   },
+   {
+    "mttd_hours": 7.2,
+    "mttr_hours": 28.3,
+    "alerts_triaged": 2070,
+    "false_positive_pct": 31.7,
+    "patch_compliance_pct": 88.8,
+    "edr_coverage_pct": 94.3,
+    "mfa_coverage_pct": 92.4,
+    "phishing_click_pct": 5.7,
+    "backup_success_pct": 98.2
+   },
+   {
+    "mttd_hours": 6.8,
+    "mttr_hours": 27.4,
+    "alerts_triaged": 2302,
+    "false_positive_pct": 33.0,
+    "patch_compliance_pct": 89.9,
+    "edr_coverage_pct": 94.3,
+    "mfa_coverage_pct": 92.6,
+    "phishing_click_pct": 6.1,
+    "backup_success_pct": 98.6
+   },
+   {
+    "mttd_hours": 7.8,
+    "mttr_hours": 26.4,
+    "alerts_triaged": 2106,
+    "false_positive_pct": 32.4,
+    "patch_compliance_pct": 90.2,
+    "edr_coverage_pct": 94.5,
+    "mfa_coverage_pct": 93.5,
+    "phishing_click_pct": 5.7,
+    "backup_success_pct": 98.5
+   },
+   {
+    "mttd_hours": 7.4,
+    "mttr_hours": 26.8,
+    "alerts_triaged": 2178,
+    "false_positive_pct": 31.9,
+    "patch_compliance_pct": 89.8,
+    "edr_coverage_pct": 95.2,
+    "mfa_coverage_pct": 93.8,
+    "phishing_click_pct": 5.4,
+    "backup_success_pct": 98.7
+   },
+   {
+    "mttd_hours": 6.2,
+    "mttr_hours": 24.1,
+    "alerts_triaged": 2353,
+    "false_positive_pct": 29.3,
+    "patch_compliance_pct": 89.7,
+    "edr_coverage_pct": 95.4,
+    "mfa_coverage_pct": 94.0,
+    "phishing_click_pct": 5.1,
+    "backup_success_pct": 98.8
+   },
+   {
+    "mttd_hours": 7.0,
+    "mttr_hours": 22.6,
+    "alerts_triaged": 2217,
+    "false_positive_pct": 31.4,
+    "patch_compliance_pct": 90.9,
+    "edr_coverage_pct": 95.3,
+    "mfa_coverage_pct": 94.0,
+    "phishing_click_pct": 5.0,
+    "backup_success_pct": 98.9
+   },
+   {
+    "mttd_hours": 6.7,
+    "mttr_hours": 22.4,
+    "alerts_triaged": 2295,
+    "false_positive_pct": 29.5,
+    "patch_compliance_pct": 91.4,
+    "edr_coverage_pct": 95.4,
+    "mfa_coverage_pct": 94.3,
+    "phishing_click_pct": 5.1,
+    "backup_success_pct": 98.4
+   },
+   {
+    "mttd_hours": 6.3,
+    "mttr_hours": 22.4,
+    "alerts_triaged": 2280,
+    "false_positive_pct": 29.8,
+    "patch_compliance_pct": 91.6,
+    "edr_coverage_pct": 95.9,
+    "mfa_coverage_pct": 94.8,
+    "phishing_click_pct": 4.9,
+    "backup_success_pct": 99.0
+   },
+   {
+    "mttd_hours": 5.6,
+    "mttr_hours": 22.0,
+    "alerts_triaged": 2450,
+    "false_positive_pct": 29.9,
+    "patch_compliance_pct": 92.1,
+    "edr_coverage_pct": 96.2,
+    "mfa_coverage_pct": 94.9,
+    "phishing_click_pct": 5.0,
+    "backup_success_pct": 98.8
+   },
+   {
+    "mttd_hours": 6.3,
+    "mttr_hours": 23.7,
+    "alerts_triaged": 2341,
+    "false_positive_pct": 28.6,
+    "patch_compliance_pct": 92.1,
+    "edr_coverage_pct": 96.2,
+    "mfa_coverage_pct": 95.5,
+    "phishing_click_pct": 4.9,
+    "backup_success_pct": 99.1
+   },
+   {
+    "mttd_hours": 5.2,
+    "mttr_hours": 22.1,
+    "alerts_triaged": 2474,
+    "false_positive_pct": 28.7,
+    "patch_compliance_pct": 92.4,
+    "edr_coverage_pct": 96.6,
+    "mfa_coverage_pct": 95.5,
+    "phishing_click_pct": 4.6,
+    "backup_success_pct": 99.0
+   }
+  ],
+  "threats": {
+   "phishing": [
+    112,
+    118,
+    114,
+    124,
+    127,
+    124,
+    123,
+    137,
+    136,
+    134,
+    139,
+    143,
+    142,
+    142,
+    143,
+    146,
+    152,
+    166,
+    167,
+    169,
+    165,
+    177,
+    190,
+    191,
+    186,
+    203
+   ],
+   "credential_attacks": [
+    237,
+    246,
+    236,
+    258,
+    261,
+    258,
+    242,
+    240,
+    243,
+    273,
+    262,
+    278,
+    278,
+    275,
+    265,
+    301,
+    300,
+    284,
+    286,
+    292,
+    291,
+    310,
+    326,
+    305,
+    331,
+    344
+   ],
+   "malware": [
+    62,
+    65,
+    63,
+    69,
+    68,
+    66,
+    59,
+    65,
+    57,
+    59,
+    56,
+    66,
+    66,
+    60,
+    56,
+    65,
+    58,
+    56,
+    63,
+    65,
+    65,
+    57,
+    61,
+    58,
+    59,
+    61
+   ],
+   "intrusion_attempts": [
+    394,
+    399,
+    405,
+    404,
+    409,
+    391,
+    400,
+    409,
+    386,
+    378,
+    375,
+    405,
+    367,
+    387,
+    362,
+    354,
+    384,
+    349,
+    361,
+    359,
+    354,
+    378,
+    370,
+    337,
+    351,
+    353
+   ],
+   "data_exfiltration_attempts": [
+    11,
+    9,
+    10,
+    9,
+    9,
+    10,
+    11,
+    11,
+    8,
+    9,
+    11,
+    10,
+    11,
+    10,
+    11,
+    10,
+    11,
+    13,
+    10,
+    11,
+    13,
+    11,
+    11,
+    11,
+    14,
+    11
+   ]
+  }
+ },
+ "compliance_history": {
+  "soc2": [
+   66.0,
+   67.5,
+   69.0,
+   70.2,
+   72.0,
+   73.4,
+   75.0,
+   76.8,
+   78.5,
+   80.1,
+   82.0
+  ],
+  "iso27001": [
+   74.0,
+   75.2,
+   76.0,
+   77.5,
+   78.1,
+   79.6,
+   80.4,
+   81.9,
+   83.0,
+   84.2,
+   85.0
+  ],
+  "nist_csf": [
+   60.5,
+   62.0,
+   63.1,
+   65.0,
+   66.4,
+   68.0,
+   69.2,
+   71.5,
+   73.0,
+   74.6,
+   76.0
+  ],
+  "gdpr": [
+   38.0,
+   39.5,
+   41.0,
+   42.8,
+   44.5,
+   46.7,
+   48.9,
+   50.6,
+   52.8,
+   55.1,
+   57.0
+  ]
+ },
+ "risks": [
+  {
+   "ref": "R-01",
+   "title": "Ransomware disrupts the customer-facing platform",
+   "category": "Cyber",
+   "owner": "VP Infrastructure",
+   "inherent": [
+    4,
+    5
+   ],
+   "residual": [
+    3,
+    5
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": -21
+  },
+  {
+   "ref": "R-02",
+   "title": "Compromise of privileged cloud identities",
+   "category": "Identity",
+   "owner": "Head of Identity & Access",
+   "inherent": [
+    4,
+    5
+   ],
+   "residual": [
+    3,
+    4
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 45
+  },
+  {
+   "ref": "R-03",
+   "title": "Critical SaaS provider breach exposes customer data",
+   "category": "Third party",
+   "owner": "Third-Party Risk Lead",
+   "inherent": [
+    4,
+    4
+   ],
+   "residual": [
+    3,
+    5
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": -12
+  },
+  {
+   "ref": "R-04",
+   "title": "Data subject requests not fulfilled within GDPR deadlines",
+   "category": "Privacy",
+   "owner": "Data Protection Officer",
+   "inherent": [
+    3,
+    4
+   ],
+   "residual": [
+    3,
+    3
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 30
+  },
+  {
+   "ref": "R-05",
+   "title": "Insider exfiltration of source code",
+   "category": "Insider",
+   "owner": "Security Operations Lead",
+   "inherent": [
+    3,
+    4
+   ],
+   "residual": [
+    2,
+    4
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 90
+  },
+  {
+   "ref": "R-06",
+   "title": "Unpatched internet-facing systems exploited",
+   "category": "Vulnerability",
+   "owner": "VP Infrastructure",
+   "inherent": [
+    5,
+    4
+   ],
+   "residual": [
+    4,
+    4
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": -6
+  },
+  {
+   "ref": "R-07",
+   "title": "Business email compromise leads to payment fraud",
+   "category": "Fraud",
+   "owner": "Finance Controls Lead",
+   "inherent": [
+    4,
+    4
+   ],
+   "residual": [
+    3,
+    3
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 60
+  },
+  {
+   "ref": "R-08",
+   "title": "Cloud storage misconfiguration exposes data",
+   "category": "Cloud",
+   "owner": "Cloud Platform Lead",
+   "inherent": [
+    4,
+    4
+   ],
+   "residual": [
+    2,
+    4
+   ],
+   "treatment": "mitigate",
+   "status": "monitoring",
+   "due_in_days": 120
+  },
+  {
+   "ref": "R-09",
+   "title": "Loss of primary cloud region without tested failover",
+   "category": "Resilience",
+   "owner": "Head of SRE",
+   "inherent": [
+    2,
+    5
+   ],
+   "residual": [
+    2,
+    4
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 75
+  },
+  {
+   "ref": "R-10",
+   "title": "Software supply-chain compromise via open-source dependency",
+   "category": "Supply chain",
+   "owner": "Head of Engineering",
+   "inherent": [
+    3,
+    5
+   ],
+   "residual": [
+    3,
+    4
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 50
+  },
+  {
+   "ref": "R-11",
+   "title": "Confidential data entered into unapproved generative tools",
+   "category": "Emerging technology",
+   "owner": "Security Governance Lead",
+   "inherent": [
+    3,
+    4
+   ],
+   "residual": [
+    2,
+    3
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 40
+  },
+  {
+   "ref": "R-12",
+   "title": "Insufficient logging prevents incident reconstruction",
+   "category": "Detection",
+   "owner": "Security Operations Lead",
+   "inherent": [
+    3,
+    3
+   ],
+   "residual": [
+    2,
+    3
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 35
+  },
+  {
+   "ref": "R-13",
+   "title": "Payroll provider outage delays payroll",
+   "category": "Third party",
+   "owner": "Finance Operations Lead",
+   "inherent": [
+    2,
+    3
+   ],
+   "residual": [
+    2,
+    2
+   ],
+   "treatment": "transfer",
+   "status": "open",
+   "due_in_days": null
+  },
+  {
+   "ref": "R-14",
+   "title": "Phishing-led credential theft",
+   "category": "Cyber",
+   "owner": "Security Awareness Lead",
+   "inherent": [
+    5,
+    3
+   ],
+   "residual": [
+    4,
+    3
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": 14
+  },
+  {
+   "ref": "R-15",
+   "title": "Third-party remote access abused",
+   "category": "Third party",
+   "owner": "Third-Party Risk Lead",
+   "inherent": [
+    3,
+    4
+   ],
+   "residual": [
+    3,
+    4
+   ],
+   "treatment": "mitigate",
+   "status": "open",
+   "due_in_days": -3
+  },
+  {
+   "ref": "R-16",
+   "title": "Legacy data center decommission delayed",
+   "category": "Operational",
+   "owner": "VP Infrastructure",
+   "inherent": [
+    3,
+    2
+   ],
+   "residual": [
+    1,
+    2
+   ],
+   "treatment": "mitigate",
+   "status": "closed",
+   "due_in_days": -60
+  }
+ ],
+ "controls": [
+  {
+   "framework": "soc2",
+   "ref": "CC1.1",
+   "title": "Commitment to integrity and ethical values",
+   "domain": "Control environment",
+   "owner": "People Operations",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC2.1",
+   "title": "Relevant, quality information supports internal control",
+   "domain": "Information & communication",
+   "owner": "Security Governance",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC3.2",
+   "title": "Risks to objectives are identified and analyzed",
+   "domain": "Risk assessment",
+   "owner": "Security Governance",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC5.2",
+   "title": "General controls over technology are selected and developed",
+   "domain": "Control activities",
+   "owner": "Engineering",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC6.1",
+   "title": "Logical access security over protected assets",
+   "domain": "Logical access",
+   "owner": "Identity & Access",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC6.2",
+   "title": "User registration, authorization and deprovisioning",
+   "domain": "Logical access",
+   "owner": "Identity & Access",
+   "status": "implemented",
+   "evidence_fresh": false,
+   "tested_days_ago": 410
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC6.6",
+   "title": "Boundary protection against external threats",
+   "domain": "Logical access",
+   "owner": "Network Security",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC7.2",
+   "title": "Security events are monitored and analyzed",
+   "domain": "System operations",
+   "owner": "Security Operations",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC7.4",
+   "title": "Security incidents are responded to",
+   "domain": "System operations",
+   "owner": "Security Operations",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC8.1",
+   "title": "Changes are authorized, tested and approved",
+   "domain": "Change management",
+   "owner": "Engineering",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "CC9.2",
+   "title": "Vendor and business partner risk is managed",
+   "domain": "Risk mitigation",
+   "owner": "Third-Party Risk",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "soc2",
+   "ref": "A1.2",
+   "title": "Backup and recovery infrastructure is maintained",
+   "domain": "Availability",
+   "owner": "Site Reliability",
+   "status": "implemented",
+   "evidence_fresh": false,
+   "tested_days_ago": 395
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.5.1",
+   "title": "Policies for information security",
+   "domain": "Organizational",
+   "owner": "Security Governance",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.5.9",
+   "title": "Inventory of information and associated assets",
+   "domain": "Organizational",
+   "owner": "IT Operations",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.5.15",
+   "title": "Access control",
+   "domain": "Organizational",
+   "owner": "Identity & Access",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.5.19",
+   "title": "Information security in supplier relationships",
+   "domain": "Organizational",
+   "owner": "Third-Party Risk",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.5.24",
+   "title": "Incident management planning and preparation",
+   "domain": "Organizational",
+   "owner": "Security Operations",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.5.30",
+   "title": "ICT readiness for business continuity",
+   "domain": "Organizational",
+   "owner": "Site Reliability",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.6.3",
+   "title": "Information security awareness, education and training",
+   "domain": "People",
+   "owner": "Security Awareness",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.7.4",
+   "title": "Physical security monitoring",
+   "domain": "Physical",
+   "owner": "Facilities",
+   "status": "not_applicable",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.8.2",
+   "title": "Privileged access rights",
+   "domain": "Technological",
+   "owner": "Identity & Access",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.8.8",
+   "title": "Management of technical vulnerabilities",
+   "domain": "Technological",
+   "owner": "Vulnerability Management",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.8.13",
+   "title": "Information backup",
+   "domain": "Technological",
+   "owner": "Site Reliability",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.8.15",
+   "title": "Logging",
+   "domain": "Technological",
+   "owner": "Security Operations",
+   "status": "implemented",
+   "evidence_fresh": false,
+   "tested_days_ago": 380
+  },
+  {
+   "framework": "iso27001",
+   "ref": "A.8.28",
+   "title": "Secure coding",
+   "domain": "Technological",
+   "owner": "Engineering",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "GV.OC-01",
+   "title": "Organizational mission informs cybersecurity risk management",
+   "domain": "Govern",
+   "owner": "Security Governance",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "GV.RM-01",
+   "title": "Risk management objectives are established",
+   "domain": "Govern",
+   "owner": "Security Governance",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "GV.SC-07",
+   "title": "Supplier risks are identified, assessed and monitored",
+   "domain": "Govern",
+   "owner": "Third-Party Risk",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "ID.AM-01",
+   "title": "Hardware inventories are maintained",
+   "domain": "Identify",
+   "owner": "IT Operations",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "ID.RA-01",
+   "title": "Asset vulnerabilities are identified and recorded",
+   "domain": "Identify",
+   "owner": "Vulnerability Management",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "PR.AA-01",
+   "title": "Identities and credentials are managed",
+   "domain": "Protect",
+   "owner": "Identity & Access",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "PR.DS-01",
+   "title": "Data at rest is protected",
+   "domain": "Protect",
+   "owner": "Cloud Platform",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "DE.CM-01",
+   "title": "Networks are monitored for adverse events",
+   "domain": "Detect",
+   "owner": "Security Operations",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "DE.AE-02",
+   "title": "Adverse events are analyzed",
+   "domain": "Detect",
+   "owner": "Security Operations",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "RS.MA-01",
+   "title": "Incident response plan is executed",
+   "domain": "Respond",
+   "owner": "Security Operations",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "nist_csf",
+   "ref": "RC.RP-01",
+   "title": "Recovery plan is executed",
+   "domain": "Recover",
+   "owner": "Site Reliability",
+   "status": "missing",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.5",
+   "title": "Principles relating to processing of personal data",
+   "domain": "Principles",
+   "owner": "Data Protection Office",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.12",
+   "title": "Data subject requests handled within one month",
+   "domain": "Data subject rights",
+   "owner": "Data Protection Office",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.25",
+   "title": "Data protection by design and by default",
+   "domain": "Accountability",
+   "owner": "Engineering",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.28",
+   "title": "Processor contracts meet Article 28 terms",
+   "domain": "Processors",
+   "owner": "Legal",
+   "status": "partial",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.30",
+   "title": "Records of processing activities",
+   "domain": "Accountability",
+   "owner": "Data Protection Office",
+   "status": "implemented",
+   "evidence_fresh": false,
+   "tested_days_ago": 420
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.32",
+   "title": "Security of processing",
+   "domain": "Security",
+   "owner": "Security Governance",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.33",
+   "title": "Breach notification to the supervisory authority",
+   "domain": "Security",
+   "owner": "Security Operations",
+   "status": "implemented",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.35",
+   "title": "Data protection impact assessments",
+   "domain": "Accountability",
+   "owner": "Data Protection Office",
+   "status": "missing",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  },
+  {
+   "framework": "gdpr",
+   "ref": "Art.44",
+   "title": "International transfers safeguarded",
+   "domain": "Transfers",
+   "owner": "Legal",
+   "status": "missing",
+   "evidence_fresh": true,
+   "tested_days_ago": 60
+  }
+ ],
+ "incidents": [
+  {
+   "ref": "INC-2045",
+   "title": "Storage bucket ACL set to public (no access observed)",
+   "severity": 4,
+   "category": "Cloud misconfiguration",
+   "business_unit": "Data Platform",
+   "status": "open",
+   "detected_days_ago": 0.5,
+   "ack_minutes": 18,
+   "contained_hours": null,
+   "resolved_hours": null
+  },
+  {
+   "ref": "INC-2044",
+   "title": "Suspicious OAuth consent grant in collaboration suite",
+   "severity": 2,
+   "category": "Identity",
+   "business_unit": "Corporate IT",
+   "status": "open",
+   "detected_days_ago": 1.2,
+   "ack_minutes": 9,
+   "contained_hours": null,
+   "resolved_hours": null
+  },
+  {
+   "ref": "INC-2043",
+   "title": "Commodity malware blocked on finance laptop",
+   "severity": 3,
+   "category": "Malware",
+   "business_unit": "Finance",
+   "status": "contained",
+   "detected_days_ago": 2.1,
+   "ack_minutes": 12,
+   "contained_hours": 3.5,
+   "resolved_hours": null
+  },
+  {
+   "ref": "INC-2041",
+   "title": "Credential-stuffing campaign against customer login portal",
+   "severity": 2,
+   "category": "Credential attack",
+   "business_unit": "Customer Platform",
+   "status": "investigating",
+   "detected_days_ago": 5.3,
+   "ack_minutes": 7,
+   "contained_hours": null,
+   "resolved_hours": null
+  },
+  {
+   "ref": "INC-2040",
+   "title": "Vendor-reported vulnerability in hosted support desk",
+   "severity": 3,
+   "category": "Third party",
+   "business_unit": "Customer Support",
+   "status": "investigating",
+   "detected_days_ago": 6.4,
+   "ack_minutes": 35,
+   "contained_hours": null,
+   "resolved_hours": null
+  },
+  {
+   "ref": "INC-2039",
+   "title": "Phishing campaign impersonating the payroll provider",
+   "severity": 3,
+   "category": "Phishing",
+   "business_unit": "Corporate IT",
+   "status": "contained",
+   "detected_days_ago": 8.2,
+   "ack_minutes": 14,
+   "contained_hours": 6.0,
+   "resolved_hours": null
+  },
+  {
+   "ref": "INC-2038",
+   "title": "Brute-force attempts on VPN gateway",
+   "severity": 3,
+   "category": "Credential attack",
+   "business_unit": "Corporate IT",
+   "status": "resolved",
+   "detected_days_ago": 11,
+   "ack_minutes": 10,
+   "contained_hours": 2.0,
+   "resolved_hours": 9.5
+  },
+  {
+   "ref": "INC-2036",
+   "title": "Lost laptop with full-disk encryption",
+   "severity": 4,
+   "category": "Physical",
+   "business_unit": "Sales",
+   "status": "resolved",
+   "detected_days_ago": 15,
+   "ack_minutes": 40,
+   "contained_hours": 1.0,
+   "resolved_hours": 26
+  },
+  {
+   "ref": "INC-2035",
+   "title": "Exposed API key in public code repository",
+   "severity": 2,
+   "category": "Secrets exposure",
+   "business_unit": "Engineering",
+   "status": "resolved",
+   "detected_days_ago": 19,
+   "ack_minutes": 6,
+   "contained_hours": 1.5,
+   "resolved_hours": 14
+  },
+  {
+   "ref": "INC-2033",
+   "title": "Business email compromise attempt on accounts payable",
+   "severity": 2,
+   "category": "Phishing",
+   "business_unit": "Finance",
+   "status": "resolved",
+   "detected_days_ago": 26,
+   "ack_minutes": 11,
+   "contained_hours": 3.0,
+   "resolved_hours": 30
+  },
+  {
+   "ref": "INC-2031",
+   "title": "Ransomware staging tooling detected on build server",
+   "severity": 1,
+   "category": "Malware",
+   "business_unit": "Engineering",
+   "status": "resolved",
+   "detected_days_ago": 34,
+   "ack_minutes": 4,
+   "contained_hours": 5.5,
+   "resolved_hours": 52
+  },
+  {
+   "ref": "INC-2029",
+   "title": "Excessive data download by departing employee",
+   "severity": 2,
+   "category": "Insider",
+   "business_unit": "Sales",
+   "status": "resolved",
+   "detected_days_ago": 41,
+   "ack_minutes": 25,
+   "contained_hours": 8.0,
+   "resolved_hours": 61
+  },
+  {
+   "ref": "INC-2027",
+   "title": "DDoS against marketing site",
+   "severity": 3,
+   "category": "Availability",
+   "business_unit": "Marketing",
+   "status": "resolved",
+   "detected_days_ago": 48,
+   "ack_minutes": 9,
+   "contained_hours": 2.5,
+   "resolved_hours": 7
+  },
+  {
+   "ref": "INC-2025",
+   "title": "Misrouted customer export email",
+   "severity": 3,
+   "category": "Data handling",
+   "business_unit": "Customer Success",
+   "status": "resolved",
+   "detected_days_ago": 55,
+   "ack_minutes": 30,
+   "contained_hours": 1.0,
+   "resolved_hours": 20
+  },
+  {
+   "ref": "INC-2022",
+   "title": "Phishing credential harvest of three employees",
+   "severity": 2,
+   "category": "Phishing",
+   "business_unit": "Corporate IT",
+   "status": "resolved",
+   "detected_days_ago": 63,
+   "ack_minutes": 13,
+   "contained_hours": 4.0,
+   "resolved_hours": 28
+  },
+  {
+   "ref": "INC-2019",
+   "title": "Unpatched web server exploited (contained to DMZ)",
+   "severity": 2,
+   "category": "Vulnerability exploitation",
+   "business_unit": "Customer Platform",
+   "status": "resolved",
+   "detected_days_ago": 71,
+   "ack_minutes": 8,
+   "contained_hours": 6.5,
+   "resolved_hours": 44
+  },
+  {
+   "ref": "INC-2016",
+   "title": "Malicious browser extension on support workstations",
+   "severity": 3,
+   "category": "Malware",
+   "business_unit": "Customer Support",
+   "status": "resolved",
+   "detected_days_ago": 79,
+   "ack_minutes": 22,
+   "contained_hours": 5.0,
+   "resolved_hours": 18
+  },
+  {
+   "ref": "INC-2013",
+   "title": "Third-party SSO outage",
+   "severity": 4,
+   "category": "Third party",
+   "business_unit": "Corporate IT",
+   "status": "resolved",
+   "detected_days_ago": 86,
+   "ack_minutes": 45,
+   "contained_hours": 3.0,
+   "resolved_hours": 6
+  },
+  {
+   "ref": "INC-2009",
+   "title": "Suspicious login from new country for executive account",
+   "severity": 3,
+   "category": "Identity",
+   "business_unit": "Executive Office",
+   "status": "resolved",
+   "detected_days_ago": 101,
+   "ack_minutes": 10,
+   "contained_hours": 1.0,
+   "resolved_hours": 8
+  },
+  {
+   "ref": "INC-2004",
+   "title": "Card-testing attack on checkout API",
+   "severity": 2,
+   "category": "Fraud",
+   "business_unit": "Customer Platform",
+   "status": "resolved",
+   "detected_days_ago": 118,
+   "ack_minutes": 9,
+   "contained_hours": 4.5,
+   "resolved_hours": 33
+  }
+ ],
+ "vendors": [
+  {
+   "name": "Ledgerline Payments",
+   "service": "Payment processing",
+   "tier": "critical",
+   "data_access": "restricted",
+   "assessment_score": 82,
+   "assessed_days_ago": 200,
+   "has_soc2_report": true,
+   "open_findings": 1,
+   "critical_findings": 0,
+   "renewal_in_days": 140
+  },
+  {
+   "name": "Orbitline CDN",
+   "service": "Edge delivery and WAF",
+   "tier": "critical",
+   "data_access": "internal",
+   "assessment_score": 88,
+   "assessed_days_ago": 120,
+   "has_soc2_report": true,
+   "open_findings": 0,
+   "critical_findings": 0,
+   "renewal_in_days": 300
+  },
+  {
+   "name": "Quillfeather HR",
+   "service": "HR information system",
+   "tier": "high",
+   "data_access": "restricted",
+   "assessment_score": 61,
+   "assessed_days_ago": 420,
+   "has_soc2_report": false,
+   "open_findings": 4,
+   "critical_findings": 1,
+   "renewal_in_days": 45
+  },
+  {
+   "name": "Tessellate Analytics",
+   "service": "Product analytics",
+   "tier": "high",
+   "data_access": "confidential",
+   "assessment_score": 58,
+   "assessed_days_ago": 300,
+   "has_soc2_report": false,
+   "open_findings": 3,
+   "critical_findings": 1,
+   "renewal_in_days": 75
+  },
+  {
+   "name": "Harborlight Payroll",
+   "service": "Payroll processing",
+   "tier": "critical",
+   "data_access": "restricted",
+   "assessment_score": 74,
+   "assessed_days_ago": 380,
+   "has_soc2_report": true,
+   "open_findings": 2,
+   "critical_findings": 0,
+   "renewal_in_days": 200
+  },
+  {
+   "name": "Cobaltwave Support Desk",
+   "service": "Customer support platform",
+   "tier": "high",
+   "data_access": "confidential",
+   "assessment_score": 66,
+   "assessed_days_ago": 150,
+   "has_soc2_report": true,
+   "open_findings": 2,
+   "critical_findings": 1,
+   "renewal_in_days": 30
+  },
+  {
+   "name": "Fernhollow eDiscovery",
+   "service": "Legal hold and eDiscovery",
+   "tier": "moderate",
+   "data_access": "confidential",
+   "assessment_score": 79,
+   "assessed_days_ago": 500,
+   "has_soc2_report": true,
+   "open_findings": 0,
+   "critical_findings": 0,
+   "renewal_in_days": 400
+  },
+  {
+   "name": "Pinecrest Office Supply",
+   "service": "Office supplies",
+   "tier": "low",
+   "data_access": "none",
+   "assessment_score": 70,
+   "assessed_days_ago": 900,
+   "has_soc2_report": false,
+   "open_findings": 0,
+   "critical_findings": 0,
+   "renewal_in_days": 210
+  },
+  {
+   "name": "Driftmark Logistics",
+   "service": "Hardware logistics",
+   "tier": "moderate",
+   "data_access": "internal",
+   "assessment_score": 72,
+   "assessed_days_ago": 200,
+   "has_soc2_report": false,
+   "open_findings": 1,
+   "critical_findings": 0,
+   "renewal_in_days": 160
+  },
+  {
+   "name": "Lumenstack Hosting",
+   "service": "Primary cloud hosting",
+   "tier": "critical",
+   "data_access": "restricted",
+   "assessment_score": 91,
+   "assessed_days_ago": 90,
+   "has_soc2_report": true,
+   "open_findings": 0,
+   "critical_findings": 0,
+   "renewal_in_days": 500
+  },
+  {
+   "name": "Silverbirch Marketing Cloud",
+   "service": "Marketing automation",
+   "tier": "moderate",
+   "data_access": "confidential",
+   "assessment_score": 55,
+   "assessed_days_ago": 640,
+   "has_soc2_report": false,
+   "open_findings": 2,
+   "critical_findings": 0,
+   "renewal_in_days": 95
+  },
+  {
+   "name": "Kestrel Code Signing",
+   "service": "Code-signing certificates",
+   "tier": "high",
+   "data_access": "internal",
+   "assessment_score": 85,
+   "assessed_days_ago": 100,
+   "has_soc2_report": true,
+   "open_findings": 0,
+   "critical_findings": 0,
+   "renewal_in_days": 250
+  }
+ ]
+}

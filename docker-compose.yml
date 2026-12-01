@@ -1,0 +1,98 @@
+# Local stack: PostgreSQL + API + web dashboards + Grafana.
+#   cp .env.example .env && docker compose up --build -d
+#   docker compose run --rm api securitypulse load-sample     # fictional demo tenant
+# Web: http://localhost:8080   API docs: http://localhost:8000/api/docs   Grafana: http://localhost:3000
+# Requires Docker Compose v2.23+ (inline `configs.content`).
+name: securitypulse
+
+x-api-env: &api-env
+  SP_ENVIRONMENT: ${SP_ENVIRONMENT:-development}
+  SP_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-securitypulse}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:-securitypulse}
+  SP_CORS_ORIGINS: '["http://localhost:8080","http://localhost:5173"]'
+  SP_LOG_LEVEL: ${SP_LOG_LEVEL:-INFO}
+
+configs:
+  reader_role:
+    # Runs once when the database volume is first initialized, before migrations grant SELECT.
+    content: |
+      CREATE ROLE securitypulse_reader LOGIN PASSWORD '${SP_GRAFANA_DB_PASSWORD:?set SP_GRAFANA_DB_PASSWORD in .env}';
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-securitypulse}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-securitypulse}
+    configs:
+      - source: reader_role
+        target: /docker-entrypoint-initdb.d/10-reader-role.sql
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    build: ./api
+    image: securitypulse-api:local
+    command: ["securitypulse", "migrate"]
+    environment: *api-env
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    build: ./api
+    image: securitypulse-api:local
+    restart: unless-stopped
+    environment: *api-env
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    build: ./web
+    image: securitypulse-web:local
+    restart: unless-stopped
+    environment:
+      API_UPSTREAM: http://api:8000
+      NGINX_RESOLVER: 127.0.0.11
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      - api
+
+  grafana:
+    image: grafana/grafana-oss:11.3.0
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?set GRAFANA_ADMIN_PASSWORD in .env}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/securitypulse.json
+      SP_GRAFANA_DB_HOST: db:5432
+      SP_GRAFANA_DB_NAME: ${POSTGRES_DB:-securitypulse}
+      SP_GRAFANA_DB_SSLMODE: disable
+      SP_GRAFANA_DB_PASSWORD: ${SP_GRAFANA_DB_PASSWORD:?set SP_GRAFANA_DB_PASSWORD in .env}
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana:/var/lib/grafana
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+volumes:
+  pgdata:
+  grafana:

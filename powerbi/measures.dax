@@ -1,0 +1,56 @@
+// SecurityPulse DAX measures. Create a "Measures" table (Enter data, one empty column) and add each.
+// Table names match the Power Query names in SecurityPulse.pq. Scores are internal management
+// metrics computed by SecurityPulse, not an audit opinion; keep the [Metrics Notice] visible on report pages.
+
+Security Score = MAX ( scores[security_score] )
+
+Security Score Change 13w = MAX ( scores[security_change_13w] )
+
+Enterprise Risk Score = MAX ( scores[risk_score] )
+
+Audit Readiness % = MAX ( scores[audit_readiness_pct] ) / 100
+
+Metrics Notice = MAX ( scores[notice] )
+
+Open Incidents =
+CALCULATE ( COUNTROWS ( incidents ), incidents[status] <> "resolved" )
+
+Open High-Severity Incidents =
+CALCULATE ( COUNTROWS ( incidents ), incidents[status] <> "resolved", incidents[severity] IN { "SEV1", "SEV2" } )
+
+Mean Hours To Resolve =
+AVERAGEX ( FILTER ( incidents, NOT ISBLANK ( incidents[hours_to_resolve] ) ), incidents[hours_to_resolve] )
+
+High Residual Risks =
+CALCULATE ( COUNTROWS ( risks ), risks[residual_score] >= 15, risks[status] <> "closed" )
+
+Overdue Risk Treatments =
+CALCULATE ( COUNTROWS ( risks ), risks[overdue] = TRUE () )
+
+Heat Map Count = SUM ( risk_heatmap[count] )
+
+// Use on a matrix (rows: likelihood desc, columns: impact) with a residual filter: kind = "residual".
+Heat Map Color =
+VAR s = MAX ( risk_heatmap[score] )
+RETURN
+    SWITCH ( TRUE (), s >= 15, "#fca5a5", s >= 10, "#fdba74", s >= 5, "#fde68a", s >= 3, "#bbf7d0", "#ecfdf5" )
+
+High-Risk Vendors =
+CALCULATE ( COUNTROWS ( vendors ), vendors[rating] = "high" )
+
+Key Vendor Exposure = MAX ( scores[key_vendor_exposure] )
+
+Critical + High Open (latest week) =
+VAR lastWeek = MAX ( vulnerabilities[week_start] )
+RETURN
+    CALCULATE ( SUM ( vulnerabilities[critical] ) + SUM ( vulnerabilities[high] ), vulnerabilities[week_start] = lastWeek )
+
+Threat Signals (actual) =
+CALCULATE ( SUM ( threat_signals[count] ), threat_signals[kind] = "actual" )
+
+Threat Signals (forecast) =
+CALCULATE ( SUM ( threat_signals[count] ), threat_signals[kind] = "forecast" )
+
+Threat Forecast Change % = MAX ( scores[threat_forecast_change_pct] ) / 100
+
+Readiness by Framework % = AVERAGE ( compliance_tracking[readiness_pct] ) / 100

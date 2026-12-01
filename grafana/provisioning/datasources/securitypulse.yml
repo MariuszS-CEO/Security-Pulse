@@ -1,0 +1,20 @@
+# Grafana reads the SecurityPulse tables through a least-privilege role (SELECT on analytics tables only).
+# The role is created by docker-compose.yml (db init) and granted by the Alembic migration.
+apiVersion: 1
+datasources:
+  - name: SecurityPulse PostgreSQL
+    uid: securitypulse-pg
+    type: grafana-postgresql-datasource
+    access: proxy
+    url: ${SP_GRAFANA_DB_HOST}
+    user: securitypulse_reader
+    isDefault: true
+    editable: false
+    jsonData:
+      database: ${SP_GRAFANA_DB_NAME}
+      sslmode: ${SP_GRAFANA_DB_SSLMODE}
+      postgresVersion: 1600
+      timescaledb: false
+      maxOpenConns: 5
+    secureJsonData:
+      password: ${SP_GRAFANA_DB_PASSWORD}
